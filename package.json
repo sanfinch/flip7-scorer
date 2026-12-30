@@ -1,0 +1,9 @@
+{
+  "name": "flip7-scorekeeper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compteur de scores et de joueurs pour le jeu Flip 7",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
