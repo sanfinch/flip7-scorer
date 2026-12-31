@@ -1,16 +1,16 @@
 /* Neumorphism UI: same soft background, light + dark shadows, raised controls, inset fields. */
 :root {
-  --bg: #232b47;
-  --surface: #232b47;
-  --surface2: #283150;
-  --border: #36416b;
-  --lo: #151a2c;
-  --hi: #323d64;
-  --text: #eef1ff;
-  --muted: #9aa5c8;
-  --accent: #ff5d5d;
+  --bg: #1e2129;
+  --surface: #1e2129;
+  --surface2: #262a35;
+  --border: #343a48;
+  --lo: #101216;
+  --hi: #2c313d;
+  --text: #f1f3f9;
+  --muted: #98a1b3;
+  --accent: #7c5cff;
   --gold: #ffc247;
-  --teal: #35d0c0;
+  --teal: #2ed3b7;
   --radius: 18px;
   --raised: 7px 7px 16px var(--lo), -7px -7px 16px var(--hi);
   --raised-sm: 4px 4px 10px var(--lo), -4px -4px 10px var(--hi);
@@ -61,11 +61,11 @@ body {
   width: 40px;
   height: 40px;
   border-radius: 12px;
-  background: linear-gradient(145deg, #ff7878, #e0323c);
+  background: linear-gradient(145deg, #a78bfa, #6d43e8);
   color: #fff;
   font-size: 22px;
   font-weight: 900;
-  box-shadow: 5px 5px 12px var(--lo), -5px -5px 12px var(--hi), 0 0 14px rgba(224, 50, 60, .35);
+  box-shadow: 5px 5px 12px var(--lo), -5px -5px 12px var(--hi), 0 0 14px rgba(124, 92, 255, .45);
 }
 .game-info { display: flex; gap: 10px; }
 .pill {
@@ -107,16 +107,16 @@ main {
 .btn:focus-visible, input:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
 .btn-primary {
-  background: linear-gradient(145deg, #ff6b6b, #e0323c);
+  background: linear-gradient(145deg, #8f6bff, #6a45f0);
   color: #fff;
-  box-shadow: 5px 5px 12px var(--lo), -5px -5px 12px var(--hi), 0 0 16px rgba(224, 50, 60, .3);
+  box-shadow: 5px 5px 12px var(--lo), -5px -5px 12px var(--hi), 0 0 16px rgba(124, 92, 255, .4);
 }
 .btn-primary:hover:not(:disabled) { color: #fff; }
 .btn-primary:active:not(:disabled) {
-  box-shadow: inset 3px 3px 8px rgba(120, 20, 30, .55), inset -2px -2px 6px rgba(255, 160, 160, .28);
+  box-shadow: inset 3px 3px 8px rgba(50, 30, 120, .55), inset -2px -2px 6px rgba(190, 170, 255, .28);
 }
 .btn-go {
-  background: linear-gradient(145deg, #3fe0cf, #1fa898);
+  background: linear-gradient(145deg, #3ddbb8, #18b89a);
   color: #06211f;
   box-shadow: 5px 5px 12px var(--lo), -5px -5px 12px var(--hi), 0 0 16px rgba(31, 168, 152, .3);
 }
@@ -147,7 +147,7 @@ input[type="text"], input[type="number"] {
   box-shadow: var(--inset);
 }
 input[type="text"]:focus, input[type="number"]:focus { outline: none; box-shadow: var(--inset), 0 0 0 2px rgba(255, 194, 71, .55); }
-input::placeholder { color: #6f7ba3; }
+input::placeholder { color: #6c7690; }
 
 /* ---------- setup ---------- */
 
@@ -190,7 +190,7 @@ input::placeholder { color: #6f7ba3; }
   font-size: 14px;
   box-shadow: var(--raised-sm);
 }
-.icon-btn:hover { color: #ff8a8a; }
+.icon-btn:hover { color: #ff8fa3; }
 .icon-btn:active { box-shadow: var(--inset-sm); }
 
 .setup-foot {
@@ -340,7 +340,7 @@ input::placeholder { color: #6f7ba3; }
 }
 .flip7-box b { color: var(--teal); }
 .flip7 input:checked + .flip7-box {
-  background: linear-gradient(145deg, #2ec4b6, #1d9488);
+  background: linear-gradient(145deg, #2ed3b7, #17a98f);
   color: #04211d;
   box-shadow: inset 3px 3px 8px rgba(8, 70, 63, .5), inset -2px -2px 6px rgba(180, 255, 246, .3);
 }
@@ -458,7 +458,7 @@ input::placeholder { color: #6f7ba3; }
 .roster-add:hover:not(:disabled) { color: var(--teal); }
 .roster-add:disabled { cursor: default; color: var(--muted); }
 .roster-forget { padding: 8px 10px 8px 4px; color: var(--muted); font-size: 12px; }
-.roster-forget:hover { color: #ff8a8a; }
+.roster-forget:hover { color: #ff8fa3; }
 .roster-add:focus-visible, .roster-forget:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
 
 .archive { max-width: 620px; margin: 28px auto 0; }
@@ -551,7 +551,7 @@ input::placeholder { color: #6f7ba3; }
 .history td { font-weight: 700; font-variant-numeric: tabular-nums; }
 .history .f7 { color: var(--teal); }
 .history .f7 em { font-style: normal; font-size: 11px; margin-left: 3px; opacity: .8; }
-.history .zero { color: #6b77a0; font-weight: 600; }
+.history .zero { color: #6c7690; font-weight: 600; }
 
 @media (max-width: 560px) {
   .setup h1 { font-size: 24px; }
