@@ -1,5 +1,5 @@
 /* Service worker: cache the app so it opens offline. */
-const CACHE = 'flip7-scorer-v2';
+const CACHE = 'flip7-scorer-v3';
 const ASSETS = [
   './',
   './index.html',
