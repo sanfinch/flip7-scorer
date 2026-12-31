@@ -187,6 +187,15 @@ input::placeholder { color: #67739a; }
 .target-field input { width: 110px; }
 .hint { color: var(--muted); font-size: 13px; margin-top: 20px; }
 
+.btn-install {
+  margin-top: 16px;
+  width: 100%;
+  background: var(--surface2);
+  border-color: var(--teal);
+  color: var(--teal);
+}
+.btn-install:hover { background: rgba(53, 208, 192, .12); filter: none; }
+
 /* ---------- game ---------- */
 
 .banner {

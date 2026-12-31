@@ -13,6 +13,25 @@
 
   let state = loadState();
   let winShown = null;
+  let deferredInstall = null;
+
+  /* ---------- install prompt ---------- */
+
+  function updateInstallButton() {
+    const btn = document.getElementById('install-btn');
+    if (btn) btn.hidden = !deferredInstall;
+  }
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredInstall = e;
+    updateInstallButton();
+  });
+
+  window.addEventListener('appinstalled', () => {
+    deferredInstall = null;
+    updateInstallButton();
+  });
 
   /* ---------- state ---------- */
 
@@ -325,6 +344,7 @@
           <button id="start-btn" class="btn btn-go" disabled>Commencer la partie</button>
         </div>
         <p class="hint">1 bust = 0 point. Un Flip 7 (7 cartes différentes) donne +15 points. Le premier joueur à atteindre le score cible gagne.</p>
+        <button id="install-btn" type="button" class="btn btn-install" hidden>Installer l'application</button>
       </section>
       <section id="archive-box" class="archive"></section>`;
 
@@ -332,6 +352,19 @@
     const nameInput = document.getElementById('player-name');
     const targetInput = document.getElementById('target');
     const list = document.getElementById('setup-list');
+    const installBtn = document.getElementById('install-btn');
+
+    updateInstallButton();
+    installBtn.addEventListener('click', async () => {
+      if (!deferredInstall) return;
+      const promptEvent = deferredInstall;
+      deferredInstall = null;
+      installBtn.hidden = true;
+      promptEvent.prompt();
+      try {
+        await promptEvent.userChoice;
+      } catch (_) { /* ignored */ }
+    });
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
