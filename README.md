@@ -13,6 +13,15 @@ Compteur de scores et gestionnaire de joueurs pour le jeu de cartes **Flip 7**.
 
 Toutes les données restent dans le navigateur (`localStorage`). Aucun serveur de données.
 
+## Installer sur téléphone
+
+L'application est une application web installable : elle s'ouvre hors ligne et depuis l'écran d'accueil.
+
+- **Android (Chrome)** : ouvrir le site, puis menu ⋮ → « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+- **iPhone (Safari)** : ouvrir le site, puis bouton Partager → « Sur l'écran d'accueil ».
+
+Le service worker (`sw.js`) met en cache la page, les styles, le script et les icônes lors de la première visite.
+
 ## Lancer l'application
 
 ```bash

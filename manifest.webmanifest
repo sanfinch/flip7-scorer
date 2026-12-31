@@ -1,0 +1,17 @@
+{
+  "name": "Flip7 Scorer",
+  "short_name": "Flip7 Scorer",
+  "description": "Compteur de scores et gestionnaire de joueurs pour le jeu Flip 7.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1120",
+  "theme_color": "#0e1120",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
